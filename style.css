@@ -1,0 +1,23 @@
+body{
+    background: linear-gradient(135deg, purple 0%, pink 100%);
+    font-family: 'Roboto Slab', serif;
+}
+.about{
+    background-color: rgba(red, green, blue, alpha) (0,0,0,0.6);
+    border-radius: 15px;
+    margin-top:50px;
+}
+.m-heading{
+    font-size: 24px;
+}
+.btn outline-warning{
+    border-width: 2px;
+    font-weight: 600;
+    padding: 10px 30px;
+    transition: all 0.3s;
+}
+
+.btn-outline-warning:hover {
+background-color: blue
+transform scale(1.05);
+}
